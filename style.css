@@ -1,0 +1,213 @@
+:root {
+    --primary-color: #2E8B57;
+    --secondary-color: #98FB98;
+    --accent-color: #FFD700;
+    --text-dark: #2c3e50;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #E6FFE6 100%);
+    min-height: 100vh;
+}
+
+.header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #228B22 100%);
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.school-logo {
+    width: 50px;
+    height: 50px;
+    background: var(--accent-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.main-content {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.welcome-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--primary-color);
+}
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.menu-item {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    min-width: 200px;
+    flex: 1;
+    max-width: 300px;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    background: var(--bg-light);
+}
+
+.menu-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.menu-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.timetable-container {
+    display: none;
+    margin-top: 2rem;
+}
+
+.timetable-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.timetable-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.timetable-table {
+    margin: 0;
+}
+
+.timetable-table th {
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    font-weight: 600;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    border: none;
+}
+
+.timetable-table td {
+    text-align: center;
+    padding: 1rem 0.5rem;
+    border: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+.subject {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.teacher {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.back-btn {
+    background: var(--primary-color);
+    border: none;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #228B22;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.student-info {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #FFF8DC 100%);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.student-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.student-class {
+    color: #6c757d;
+    margin: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .menu-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-item {
+        min-width: 100%;
+        max-width: 100%;
+    }
+
+    .timetable-table {
+        font-size: 0.8rem;
+    }
+
+    .timetable-table th,
+    .timetable-table td {
+        padding: 0.5rem 0.25rem;
+    }
+
+    .welcome-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .timetable-table {
+        font-size: 0.7rem;
+    }
+
+    .menu-icon {
+        font-size: 2.5rem;
+    }
+
+    .school-logo {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}

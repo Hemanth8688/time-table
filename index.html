@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Flowers School - Student Portal</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <div class="school-logo me-3">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div>
+                        <h1 class="h4 mb-0">Spring Flowers School</h1>
+                        <small class="opacity-75">Student Portal</small>
+                    </div>
+                </div>
+                <div class="d-none d-md-block">
+                    <i class="fas fa-user-graduate fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <!-- Main Dashboard -->
+        <div id="dashboard" class="dashboard-container">
+            <!-- Welcome Card -->
+            <div class="welcome-card">
+                <div class="student-info">
+                    <h2 class="student-name">Welcome, Alex Johnson!</h2>
+                    <p class="student-class">Class 10-A | Roll No: 2024</p>
+                </div>
+                <h3 class="text-center mb-4 text-success">
+                    <i class="fas fa-home me-2"></i>Student Dashboard
+                </h3>
+                <p class="text-center text-muted mb-0">
+                    Access your academic information and school resources
+                </p>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <div class="menu-item" onclick="showTimetable()">
+                    <div class="menu-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h4 class="menu-title">TimeTable</h4>
+                </div>
+
+                <div class="menu-item" onclick="showComingSoon('Assignments')">
+                    <div class="menu-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h4 class="menu-title">Assignments</h4>
+                </div>
+
+                <div class="menu-item" onclick="showComingSoon('Grades')">
+                    <div class="menu-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4 class="menu-title">Grades</h4>
+                </div>
+
+                <div class="menu-item" onclick="showComingSoon('Attendance')">
+                    <div class="menu-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h4 class="menu-title">Attendance</h4>
+                </div>
+
+                <div class="menu-item" onclick="showComingSoon('Library')">
+                    <div class="menu-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h4 class="menu-title">Library</h4>
+                </div>
+
+                <div class="menu-item" onclick="showComingSoon('Notices')">
+                    <div class="menu-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h4 class="menu-title">Notices</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timetable Section -->
+        <div id="timetable" class="timetable-container">
+            <button class="btn back-btn" onclick="showDashboard()">
+                <i class="fas fa-arrow-left me-2"></i>Back to Dashboard
+            </button>
+            
+            <div class="timetable-card">
+                <div class="timetable-header">
+                    <h3 class="mb-1">
+                        <i class="fas fa-calendar-alt me-2"></i>My TimeTable
+                    </h3>
+                    <p class="mb-0 opacity-75">Class 10-A | Academic Year 2024-25</p>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="table timetable-table mb-0">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Monday</th>
+                                <th>Tuesday</th>
+                                <th>Wednesday</th>
+                                <th>Thursday</th>
+                                <th>Friday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>9:00-9:45</strong></td>
+                                <td>
+                                    <div class="subject">Mathematics</div>
+                                    <div class="teacher">Ms. Sarah</div>
+                                </td>
+                                <td>
+                                    <div class="subject">English</div>
+                                    <div class="teacher">Mr. John</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Physics</div>
+                                    <div class="teacher">Dr. Smith</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Chemistry</div>
+                                    <div class="teacher">Ms. Lisa</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Biology</div>
+                                    <div class="teacher">Dr. Brown</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>9:45-10:30</strong></td>
+                                <td>
+                                    <div class="subject">English</div>
+                                    <div class="teacher">Mr. John</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Mathematics</div>
+                                    <div class="teacher">Ms. Sarah</div>
+                                </td>
+                                <td>
+                                    <div class="subject">History</div>
+                                    <div class="teacher">Mr. Davis</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Geography</div>
+                                    <div class="teacher">Ms. Wilson</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Computer</div>
+                                    <div class="teacher">Mr. Tech</div>
+                                </td>
+                            </tr>
+                            <tr class="table-warning">
+                                <td><strong>10:30-10:45</strong></td>
+                                <td colspan="5" class="text-center">
+                                    <i class="fas fa-coffee me-2"></i><strong>BREAK</strong>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>10:45-11:30</strong></td>
+                                <td>
+                                    <div class="subject">Physics</div>
+                                    <div class="teacher">Dr. Smith</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Chemistry</div>
+                                    <div class="teacher">Ms. Lisa</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Mathematics</div>
+                                    <div class="teacher">Ms. Sarah</div>
+                                </td>
+                                <td>
+                                    <div class="subject">English</div>
+                                    <div class="teacher">Mr. John</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Art</div>
+                                    <div class="teacher">Ms. Creative</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>11:30-12:15</strong></td>
+                                <td>
+                                    <div class="subject">History</div>
+                                    <div class="teacher">Mr. Davis</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Geography</div>
+                                    <div class="teacher">Ms. Wilson</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Biology</div>
+                                    <div class="teacher">Dr. Brown</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Physical Ed</div>
+                                    <div class="teacher">Coach Mike</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Music</div>
+                                    <div class="teacher">Ms. Melody</div>
+                                </td>
+                            </tr>
+                            <tr class="table-info">
+                                <td><strong>12:15-1:00</strong></td>
+                                <td colspan="5" class="text-center">
+                                    <i class="fas fa-utensils me-2"></i><strong>LUNCH BREAK</strong>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>1:00-1:45</strong></td>
+                                <td>
+                                    <div class="subject">Computer</div>
+                                    <div class="teacher">Mr. Tech</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Physical Ed</div>
+                                    <div class="teacher">Coach Mike</div>
+                                </td>
+                                <td>
+                                    <div class="subject">English</div>
+                                    <div class="teacher">Mr. John</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Mathematics</div>
+                                    <div class="teacher">Ms. Sarah</div>
+                                </td>
+                                <td>
+                                    <div class="subject">Study Hall</div>
+                                    <div class="teacher">Self Study</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 mt-5" style="background: var(--primary-color); color: white;">
+        <div class="container">
+            <p class="mb-0">
+                <i class="fas fa-seedling me-2"></i>
+                Spring Flowers School - Nurturing Young Minds Since 1990
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function showTimetable() {
+            document.getElementById('dashboard').style.display = 'none';
+            document.getElementById('timetable').style.display = 'block';
+            
+            // Add smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showDashboard() {
+            document.getElementById('timetable').style.display = 'none';
+            document.getElementById('dashboard').style.display = 'block';
+            
+            // Add smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showComingSoon(feature) {
+            alert(`${feature} feature is coming soon! 🎓\n\nThis feature will be available in the next update of the Spring Flowers School app.`);
+        }
+
+        
+    </script>
+</body>
+</html>
